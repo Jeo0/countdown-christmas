@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Countdown</title>
+        <link rel="stylesheet" href="style.css">
+
+    </head>
+    <body>
+        <img id="picture" src="imejes/santa n rudolf chilling.jpg" alt="" draggable="false" fetchpriority="high">
+
+        <!-- countdown and sheet -->
+        <canvas id="cloth"></canvas>
+
+
+        <!-- the other layer that makes the cloth above distorted -->
+        <div id="sheet">
+            <p class="rainbow-animated">countdown till christmas🎄🔔🎁☃️!!!</p>
+            <div id="countdown"></div>
+        </div>
+
+        <svg id="cursor" width="1" height="1" aria-hidden="true">
+            <path d="M10 0 L-12 -15 L-10 -2.5 L-22 -2.5 L-22 2.5 L-10 2.5 L-12 15 Z"
+                fill="#fff" stroke="#000" stroke-width="0.8" stroke-linejoin="round"/>
+        </svg>
+
+        <script src="js/countdown.js" defer></script>
+        <script src="js/cursor.js" defer></script>
+        <script src="js/cloth-sim.js" defer></script>
+        <script src="js/cloth-render.js" defer></script>
+        <script src="js/audio.js" defer></script>
+        <script src="js/sheet.js" defer></script>
+    </body>
+</html>

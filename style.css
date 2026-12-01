@@ -1,0 +1,60 @@
+// for the gay animation 
+.rainbow-animated {
+  background: linear-gradient(90deg, red, orange, yellow, lime, cyan, blue, magenta, red);
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: rainbow-shift 3s linear infinite;
+}
+
+@keyframes rainbow-shift {
+  to { background-position: -200% 0; }
+}
+
+* { cursor: none; }
+
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: none;
+}
+
+#picture {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  -webkit-user-drag: none;
+}
+
+#cloth {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* Invisible layout copy of the sheet; shown only if WebGL is unavailable */
+#sheet {
+  position: fixed;
+  inset: 0;
+  background: #fff;
+  visibility: hidden;
+}
+
+#cursor {
+  position: fixed;
+  left: 0;
+  top: 0;
+  overflow: visible;
+  pointer-events: none;
+  transform-origin: 0 0;
+  visibility: hidden;
+  z-index: 10;
+}
+
